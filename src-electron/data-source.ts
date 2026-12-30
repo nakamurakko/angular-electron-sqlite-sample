@@ -4,7 +4,7 @@ import { DataSource } from 'typeorm';
 import { User } from './entities/user';
 
 export const AppDataSource: DataSource = new DataSource({
-  type: "sqlite",
+  type: "better-sqlite3",
   database: "database.sqlite",
   synchronize: true,
   logging: false,
